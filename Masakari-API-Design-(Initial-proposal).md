@@ -259,3 +259,4 @@ Knowledge of the past events such as process failures, VM failures and host fail
 
 ## DB Design
 
+![masakari DB design](https://github.com/ntt-sic/masakari/blob/master/contents/masakariDB.png)
